@@ -3,7 +3,7 @@
 
 ![13th Chamber LLC](REPLACE_WITH_MEDIA_LIBRARY_IMAGE_URL)
 
-**QSAM (Quantum System Access Module)** is the canonical Solana token. Do not quote a fixed dollar price. Post-quantum cryptography is roadmap and is not implemented in the wallet.
+**QSAM (Quantum State Amplitude Modulation)** is the canonical Solana token. Do not quote a fixed dollar price. Post-quantum cryptography is roadmap and is not implemented in the wallet.
 
 <div style="margin:18px 0;">
   <a href="https://www.paypal.com/ncp/payment/K56PDTWN9FR26" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:14px 22px;background:#0070ba;color:#fff;text-decoration:none;border-radius:8px;font-weight:700;margin-right:10px;">PayPal checkout</a>
@@ -15,7 +15,7 @@
 
 ## Launch Overview
 
-**QSAM (Quantum System Access Module)** is the utility token for the QSAM ecosystem. The canonical mint is `48YZxAUXFcEG14kEWHyBBaEx1gabprkXxQsz2ViuPZPN` (Solana Token-2022, 6 decimals, fixed supply 1,000,000,000, mint and freeze authority revoked, launched on pump.fun). The legacy mint `5nHg43TTkmCafvUPpjnvu57hWMRXUheN3CFdDuzdQM9x` is not canonical. The wallet is not quantum-proof. Post-quantum cryptography is roadmap.
+**QSAM (Quantum State Amplitude Modulation)** is the utility token for the QSAM ecosystem. The canonical mint is `48YZxAUXFcEG14kEWHyBBaEx1gabprkXxQsz2ViuPZPN` (Solana Token-2022, 6 decimals, fixed supply 1,000,000,000, mint and freeze authority revoked, launched on pump.fun). The legacy mint `5nHg43TTkmCafvUPpjnvu57hWMRXUheN3CFdDuzdQM9x` is not canonical. The wallet is not quantum-proof. Post-quantum cryptography is roadmap.
 
 - **Website:** https://13thchamberllc.com/qryptocurrency/
 - **Checkout Method:** PayPal

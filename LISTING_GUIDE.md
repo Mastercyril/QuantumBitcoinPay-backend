@@ -19,7 +19,7 @@
 - **Website:** https://13thchamberllc.com/qryptocurrency/
 - **Portal:** https://qsam.13thchamberllc.com
 - **GitHub:** https://github.com/Mastercyril/QuantumBitcoinPay-backend
-- **Description:** Quantum System Access Module token. Canonical Solana Token-2022 mint launched on pump.fun. Post-quantum cryptography is on the roadmap and is not implemented in the wallet.
+- **Description:** Quantum State Amplitude Modulation token. Canonical Solana Token-2022 mint launched on pump.fun. Post-quantum cryptography is on the roadmap and is not implemented in the wallet.
 
 ### Quantum Bitcoin (QBTC)
 - **Name:** Quantum Bitcoin

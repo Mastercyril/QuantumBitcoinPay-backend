@@ -2,7 +2,7 @@
   "qsam": {
     "name": "QSAM Quantum Token",
     "symbol": "QSAM",
-    "description": "QSAM (Quantum System Access Module) is the native utility token of the 13th Chamber LLC quantum ecosystem on Solana. The canonical token is a Solana Token-2022 mint with a fixed supply of 1,000,000,000, 6 decimals, mint authority revoked, and freeze authority revoked. It launched on pump.fun. Post-quantum cryptography for the wallet is on the roadmap and is not implemented.",
+    "description": "QSAM (Quantum State Amplitude Modulation) is the native utility token of the 13th Chamber LLC quantum ecosystem on Solana. The canonical token is a Solana Token-2022 mint with a fixed supply of 1,000,000,000, 6 decimals, mint authority revoked, and freeze authority revoked. It launched on pump.fun. Post-quantum cryptography for the wallet is on the roadmap and is not implemented.",
     "blockchain": "Solana",
     "token_standard": "Solana Token-2022",
     "mint_address": "48YZxAUXFcEG14kEWHyBBaEx1gabprkXxQsz2ViuPZPN",
@@ -162,6 +162,6 @@
       "https://t.me/quantumbitcoinpay"
     ],
     "project_launch_date": "2026-08-01",
-    "project_description": "QSAM (Quantum System Access Module) is the canonical Solana Token-2022 utility token of 13th Chamber LLC. Fixed supply is 1,000,000,000 with 6 decimals, mint and freeze authority are revoked, and the token launched on pump.fun. Post-quantum cryptography is on the roadmap and is not implemented in the wallet."
+    "project_description": "QSAM (Quantum State Amplitude Modulation) is the canonical Solana Token-2022 utility token of 13th Chamber LLC. Fixed supply is 1,000,000,000 with 6 decimals, mint and freeze authority are revoked, and the token launched on pump.fun. Post-quantum cryptography is on the roadmap and is not implemented in the wallet."
   }
 }
