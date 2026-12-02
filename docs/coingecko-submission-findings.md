@@ -14,7 +14,7 @@
 > - Portal (replaces the retired quantumbitcoinpay.com host): https://qsam.13thchamberllc.com
 > - Supply/price facts to pull live at submission time: https://api.dexscreener.com/latest/dex/tokens/48YZxAUXFcEG14kEWHyBBaEx1gabprkXxQsz2ViuPZPN
 >
-> Naming correction: QSAM = "Quantum System Access Module" (per whitepaper v2.0). The description below says
+> Naming correction: QSAM = "Quantum State Amplitude Modulation" (per whitepaper v2.0). The description below says
 > "Quantum Secure Authentication Matrix" — fix that before submitting; inconsistent naming causes rejections.
 > Also: the description says "launched via fair distribution on Pump.fun" for the 5nHg mint — that is the 48YZ mint's story.
 
@@ -39,7 +39,7 @@ https://partner.coingecko.com/request-form/coins/new
 | Contract Decimal Places | 6 |
 
 ### Project Description (Third Person, 400+ chars)
-QSAM (Quantum System Access Module) is the canonical Solana Token-2022 utility token of 13th Chamber LLC. Fixed supply is 1,000,000,000 with 6 decimals. Mint authority and freeze authority are revoked. The token launched on pump.fun. Contract: 48YZxAUXFcEG14kEWHyBBaEx1gabprkXxQsz2ViuPZPN. Post-quantum cryptography for the wallet is on the roadmap and is not implemented. Do not submit legacy mint 5nHg43TTkmCafvUPpjnvu57hWMRXUheN3CFdDuzdQM9x.
+QSAM (Quantum State Amplitude Modulation) is the canonical Solana Token-2022 utility token of 13th Chamber LLC. Fixed supply is 1,000,000,000 with 6 decimals. Mint authority and freeze authority are revoked. The token launched on pump.fun. Contract: 48YZxAUXFcEG14kEWHyBBaEx1gabprkXxQsz2ViuPZPN. Post-quantum cryptography for the wallet is on the roadmap and is not implemented. Do not submit legacy mint 5nHg43TTkmCafvUPpjnvu57hWMRXUheN3CFdDuzdQM9x.
 
 ---
 
